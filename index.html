@@ -59,6 +59,8 @@ input[type=range] { width: 100%; cursor: pointer; accent-color: var(--accent); }
 
 #file-input { display: none; }
 </style>
+<link rel="stylesheet" href="https://manabitane.jp/portal/share.css">
+<script defer src="https://manabitane.jp/portal/share.js"></script>
 </head>
 <body>
 
@@ -103,6 +105,7 @@ input[type=range] { width: 100%; cursor: pointer; accent-color: var(--accent); }
       <button class="btn btn-primary" id="dl-btn" disabled>選択中の画像を保存</button>
       <div style="height:8px"></div>
       <button class="btn btn-outline" onclick="location.reload()">リストをクリア</button>
+      <button type="button" class="mb-share" data-share-kind="material" data-share-title="画像一括縮小ツール" data-share-url="https://manabitane.jp/resize/" hidden>この教材を共有</button>
     </section>
   </div>
 </div>
